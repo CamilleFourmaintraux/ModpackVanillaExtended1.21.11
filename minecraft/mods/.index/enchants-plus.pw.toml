@@ -1,0 +1,39 @@
+filename = 'enchants-plus-1.6.jar'
+name = 'Enchants Plus'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.21.2 Pre-Release 1',
+    '1.21.2 Pre-Release 2',
+    '1.21.2-pre1',
+    '1.21.2-pre2',
+    '1.21.11',
+    '24w33a',
+    '24w34a',
+    '24w35a',
+    '24w36a',
+    '24w37a',
+    '24w38a',
+    '24w39a',
+    '24w40a',
+    '24w44a',
+    '24w45a',
+    '24w46a',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.6+mod'
+
+[download]
+hash = '08be9e9e51cb6a7a52fb3617a696ca81d50d341afb8cf761226fe70d8e7411d8d1e954b88c986b3e7a60a0f2002a6aa5a46bc8b099c4b5f0f050753604b09f0e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/N72bKhby/versions/lC2KvlTF/enchants-plus-1.6.jar'
+
+[update.modrinth]
+mod-id = 'N72bKhby'
+version = 'lC2KvlTF'

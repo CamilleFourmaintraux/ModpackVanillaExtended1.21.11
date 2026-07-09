@@ -1,0 +1,25 @@
+filename = 'beekeeperhut-fabric-3.0.3+mc1.21.11.jar'
+name = 'Friends&Foes - Beekeeper Hut (Fabric/Quilt)'
+side = 'server'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-3.0.3+mc1.21.11'
+
+[download]
+hash = '013c7564e2dffb469a3447f28018e97b56056a44fe9a978395e8c4073dd556327be696eac42c982f4e429948d7168531b5733c65c90735a6931c0a8ef187f48a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Kt4RVKEd/versions/IUhK7gB9/beekeeperhut-fabric-3.0.3%2Bmc1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'Kt4RVKEd'
+version = 'IUhK7gB9'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'POQ2i9zu'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

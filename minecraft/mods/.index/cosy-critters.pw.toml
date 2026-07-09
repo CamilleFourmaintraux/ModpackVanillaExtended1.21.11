@@ -1,0 +1,25 @@
+filename = 'cosycritters-0.3.2+1.21.11-fabric.jar'
+name = 'Cosy Critters & Creepy Crawlies'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v0.3.2+1.21.11-fabric'
+
+[download]
+hash = '79c66911fad5fef52df71d78bf7836fc9df63e0b296a3260be018d7b863c68e3548c66872ff6d4a443a3e08386b8114fedb48739ef2b944e6847318d08b0c860'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/61PI8Hzj/versions/GL9Vujrt/cosycritters-0.3.2%2B1.21.11-fabric.jar'
+
+[update.modrinth]
+mod-id = '61PI8Hzj'
+version = 'GL9Vujrt'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

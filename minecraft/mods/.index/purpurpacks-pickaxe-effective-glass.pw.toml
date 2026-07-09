@@ -1,0 +1,21 @@
+filename = 'effective_tools_pickaxe_glass_v3.12-fabric.jar'
+name = 'Pickaxe Effective Glass [PurpurPack]'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11', '26.1', '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.12-fabric'
+
+[download]
+hash = '25498b6dd09b69ad684aa8ca0e6d000fd29c7ff2e089ce2878ce1470faa4fbb9ab5f98e7e7abb7296bf5fad14c80d3e69930c8a99ecb90c636c4846194150dfe'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/y87pO5HP/versions/xOv35W2g/effective_tools_pickaxe_glass_v3.12-fabric.jar'
+
+[update.modrinth]
+mod-id = 'y87pO5HP'
+version = 'xOv35W2g'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

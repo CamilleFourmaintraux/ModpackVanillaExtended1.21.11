@@ -1,0 +1,18 @@
+filename = 'plushables-fabric-2.1.0+1.21.11.jar'
+name = 'Plushables'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.1.0+1.21.11'
+
+[download]
+hash = 'a41cfa91e156995593b10cfc33a29e2b2ce821777609457abb7ae6fa94468972eb413d2b0ba4661b198dab01805a771888c96e43b5ab63d34a76b75a42c17497'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bpUgmHBo/versions/SPUe54RU/plushables-fabric-2.1.0%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'bpUgmHBo'
+version = 'SPUe54RU'

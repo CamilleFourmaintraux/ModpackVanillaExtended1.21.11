@@ -1,0 +1,29 @@
+filename = 'copper-fire-fabric-1.21.11-1.1.0.jar'
+name = 'Copper Fire'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = '7a529ff3ddd93d322995baaa4d76bc774a14898cbbfb50cd721c93bd9896224d714bb6214c9e6bd544dedba8d69800036658fca3b9dd0213175c4b20fdf59235'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4iM9qTdD/versions/KwV5eLG3/copper-fire-fabric-1.21.11-1.1.0.jar'
+
+[update.modrinth]
+mod-id = '4iM9qTdD'
+version = 'KwV5eLG3'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7Z7a9JyH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'dQcfqGbl'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

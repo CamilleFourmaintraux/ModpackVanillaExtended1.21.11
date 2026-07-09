@@ -1,0 +1,29 @@
+filename = 'StonecuttingUpgrade-v21.11.1-mc1.21.11-Fabric.jar'
+name = 'Stonecutting Upgrade'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '21.11.1'
+
+[download]
+hash = '4f53cff70ad8b18630f38b37851887c8b02fc0425615f85d7b37c6882b1bf45aec4c2a1788578c710dfc4933477aa6d4da55235961a36a2adabb7f39d04841bf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZCLuNtSF/versions/Q3gsNwn9/StonecuttingUpgrade-v21.11.1-mc1.21.11-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'ZCLuNtSF'
+version = 'Q3gsNwn9'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

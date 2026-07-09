@@ -1,0 +1,21 @@
+filename = 'WhitePumpkins-fabric-1.21.11-1.3.0.jar'
+name = 'White Pumpkins'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.0'
+
+[download]
+hash = '16539fdeb59b88ee1bd1d05be9ac7edcef674d240a62458e5a755312ec128bd9c5be1e43ea6f894ce13df9002c0485b7adb74aeaab30a8ee9c460a7f14d3e314'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lIw0R1DW/versions/oSPNzD9I/WhitePumpkins-fabric-1.21.11-1.3.0.jar'
+
+[update.modrinth]
+mod-id = 'lIw0R1DW'
+version = 'oSPNzD9I'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

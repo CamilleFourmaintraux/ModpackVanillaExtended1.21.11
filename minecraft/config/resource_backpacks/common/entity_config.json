@@ -1,0 +1,8 @@
+{
+  "Spawn Chance": {
+    "zombieSpawnWithCopperBackpack": 0.0061728396,
+    "creeperSpawnWithLeatherBackpack": 0.0,
+    "zombieSpawnWithLeatherBackpack": 0.05,
+    "creeperSpawnWithCopperBackpack": 0.0
+  }
+}

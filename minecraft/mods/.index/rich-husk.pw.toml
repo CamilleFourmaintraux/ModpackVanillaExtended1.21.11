@@ -1,0 +1,18 @@
+filename = 'rich-husk-mcmeta-88_1.21.9.jar'
+name = 'Rich Husk'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'mcmeta-88_1.21.9+mod'
+
+[download]
+hash = 'bb3180ac8e12d89c861a8dc54ff2f0ad1a4cc9aca95534ce8db80bdb507c40e3177364d4320daacdaee7e09f7aed268405b4dd60c59177beda5d58c5a9bb569a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VOnRmvDb/versions/OpGSH1Bf/rich-husk-mcmeta-88_1.21.9.jar'
+
+[update.modrinth]
+mod-id = 'VOnRmvDb'
+version = 'OpGSH1Bf'

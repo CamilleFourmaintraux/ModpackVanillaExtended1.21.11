@@ -1,0 +1,17 @@
+[persista]
+	# The request timeout for persista http requests
+	# default: 6000
+	requestTimeout = 6000
+	# Whether to automatically fetch player data on login
+	# default: true
+	loginAutofetch = true
+	# Whether to force a refresh of player data on login instead of using cached values
+	# default: false
+	loginForceRefresh = false
+
+# Config for the supporter perks
+[supporters]
+	# The amount of minutes to fetch changes in the role versions
+	# if the value is negative or 0 it only checks at startup
+	# default: 720
+	roleCheckerMinutesInterval = 720

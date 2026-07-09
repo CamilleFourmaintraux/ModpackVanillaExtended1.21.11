@@ -1,0 +1,18 @@
+filename = 'wooltostring-v1.0.0-fabric-1.21.11.jar'
+name = "Exline's Wool to String"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '0fedc930e119e20b59f57e1093bbe53ccf4f680c466b7b4f640ea9d13a64a75b2f875be4dd8b2cca678aaac2825d255a8ab177410265317fd1351340f246bb35'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/m7fbbMbo/versions/J0DSaSae/wooltostring-v1.0.0-fabric-1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'm7fbbMbo'
+version = 'J0DSaSae'

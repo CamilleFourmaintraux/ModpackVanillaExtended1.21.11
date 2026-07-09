@@ -1,0 +1,33 @@
+filename = 'takesapillage-fabric-1.0.12+mc1.21.11.jar'
+name = 'It Takes a Pillage Continuation'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-1.0.12+mc1.21.11'
+
+[download]
+hash = '13b6a00d59db06fdc3bdab9bf7ebfb9dfce3779a52e7f67e70e9fed0143491461046dd3e2a9507a606c251e29208e9f6cc1295fcf83d8468f0d6d028bda4eb6e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QOJOg1gE/versions/ZuaFb5fY/takesapillage-fabric-1.0.12%2Bmc1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'QOJOg1gE'
+version = 'ZuaFb5fY'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'G1hIVOrD'
+type = 'REQUIRED'

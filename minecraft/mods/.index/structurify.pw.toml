@@ -1,0 +1,29 @@
+filename = 'structurify-fabric-2.0.28+mc1.21.11.jar'
+name = 'Structurify - Structure Control'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-2.0.28+mc1.21.11'
+
+[download]
+hash = 'bcc86998f90f4e45c8c48d4f43c693b2aa1b25c78dea7e75e0cfa88dbb7968f946f0ad93f5598fc6420fb5267fb9ccab8a0bacf3ac1950105b8f88064193b8ba'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yz7AM2zx/versions/OsYNg1Vu/structurify-fabric-2.0.28%2Bmc1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'yz7AM2zx'
+version = 'OsYNg1Vu'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'REQUIRED'

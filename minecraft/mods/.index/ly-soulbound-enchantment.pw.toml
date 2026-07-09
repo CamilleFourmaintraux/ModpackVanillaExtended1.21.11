@@ -1,0 +1,18 @@
+filename = 'ly-soulbound-enchantment-v1.0.6.jar'
+name = 'Soulbound Enchantment'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.0.6+mod'
+
+[download]
+hash = 'dc13818844d5c23d31294c3380ce634108a6fd1fb96b18aa51cfef5ebcefccb9f990e97ad571571bf6fa129288d85109e8964620e3a1116f00a19bff81667fa5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rX9CuCdA/versions/o6mL8dZK/ly-soulbound-enchantment-v1.0.6.jar'
+
+[update.modrinth]
+mod-id = 'rX9CuCdA'
+version = 'o6mL8dZK'

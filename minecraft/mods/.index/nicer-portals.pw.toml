@@ -1,0 +1,18 @@
+filename = 'nicerportals-1.6.1+1.21.11.jar'
+name = 'Nicer Portals'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.6.1+1.21.11'
+
+[download]
+hash = '58f992c02a2a93f9060182aeaa6e1cac9daf1d349db0c574bb10e2c7b88b564ef0267c78875c193431bfbfd6f8c761fc0a4cdfae8317a614714aef5f619f2608'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZD4RcHBZ/versions/G4XFhYPE/nicerportals-1.6.1%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'ZD4RcHBZ'
+version = 'G4XFhYPE'

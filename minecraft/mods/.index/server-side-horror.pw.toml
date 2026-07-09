@@ -1,0 +1,21 @@
+filename = 'serversidehorror-1.21.11-fabric-4.2.jar'
+name = 'Server-Side Horror'
+side = 'server'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.11-fabric-4.2'
+
+[download]
+hash = 'd5b2d2c1dad8d1cfa640c00a0edcebfb7bf9e82b40dfc60d6cb6346ac3b7b9ed290e271fce872956b8560d1159820c617602df38facc4bcec8a36af1ab669c1f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RJ4U0qmn/versions/8yRUwjoc/serversidehorror-1.21.11-fabric-4.2.jar'
+
+[update.modrinth]
+mod-id = 'RJ4U0qmn'
+version = '8yRUwjoc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'WQaxNzFg'
+type = 'REQUIRED'

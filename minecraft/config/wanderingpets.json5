@@ -1,0 +1,48 @@
+{
+  // Enable toggle wander behavior for cats (Default: true)
+  "enableBehaviorCats": true,
+
+  // Enable toggle wander behavior for wolves (Default: true)
+  "enableBehaviorWolves": true,
+
+  // Enable toggle wander behavior for parrots (Default: true)
+  "enableBehaviorParrots": true,
+
+  // Enhance cats' wander behavior, making them alternate between sitting, sleeping and wandering from time to time (Default: true)
+  "betterCatBehavior": true,
+
+  // Lower values makes cats sleep and sit more, higher values makes them wander more. Only applies if betterCatBehavior is enabled. (Default: 700) [Range: 200 ~ 2000]
+  "catsRelaxingCooldown": 700,
+
+  // Enable mod behavior for possibly compatible modded entities (Default: true)
+  "enableModdedEntities": true,
+
+  // Whitelist of modded mob IDs allowed to use mod behavior. Copy IDs from the discovered list below into here. (Default: [friendsandfoes:glare, alexsmobs:capybara, minecraft:fox])
+  "moddedMobWhitelist": [
+    "friendsandfoes:glare",
+    "alexsmobs:capybara",
+    "minecraft:fox",
+    "untitledduckmod:duck",
+    "untitledduckmod:goose",
+    "uselessreptile:lightning_chaser",
+    "uselessreptile:magmamuncher",
+    "uselessreptile:moleclaw",
+    "uselessreptile:river_pikehorn",
+    "uselessreptile:wyvern"
+  ],
+
+  // [READ-ONLY] Detected mobs that may or may not be compatible with mod behavior. Add these into the whitelist to turn on mod behavior. Requires loading a save to populate (Default: [])
+  "discoveredCompatibleMobs": [
+    "friendsandfoes:glare",
+    "untitledduckmod:duck",
+    "untitledduckmod:goose",
+    "uselessreptile:lightning_chaser",
+    "uselessreptile:magmamuncher",
+    "uselessreptile:moleclaw",
+    "uselessreptile:river_pikehorn",
+    "uselessreptile:wyvern"
+  ],
+
+  // Should log stuff (Default: false)
+  "debugMode": false
+}

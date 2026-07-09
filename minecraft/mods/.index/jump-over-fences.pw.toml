@@ -1,0 +1,25 @@
+filename = 'jumpoverfences-fabric-1.21.11-1.13.1.jar'
+name = 'Jump Over Fences'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.13.1'
+
+[download]
+hash = '3e9f68a3721687b7f67b1ba04d027a013a10560b742ecc80b2cdd6dee098c38e7b9a884ea03d8af82057908e4049887e5dba6a6a076bdefaa4a1bdab9e070a4d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4HeIHvIP/versions/KVRcSuOY/jumpoverfences-fabric-1.21.11-1.13.1.jar'
+
+[update.modrinth]
+mod-id = '4HeIHvIP'
+version = 'KVRcSuOY'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

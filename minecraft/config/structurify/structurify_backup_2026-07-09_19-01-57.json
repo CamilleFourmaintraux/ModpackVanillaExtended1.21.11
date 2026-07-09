@@ -1,0 +1,1506 @@
+{
+  "config_version": "2.0.28",
+  "config_datetime": "2026-07-09_18-59-39",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": false,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 1.2
+  },
+  "structure_namespaces": [
+    {
+      "name": "deeper_dark",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 100,
+      "max_distance_from_world_center": 0,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "ecologics",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "explorify",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "friendsandfoes",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "frostiful",
+      "is_disabled": false,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "global",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": false,
+      "min_distance_from_world_center": 2000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "ivp",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "new_villages",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 5000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nullscape",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 9000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "scorchful",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 420,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "takesapillage",
+      "is_disabled": false,
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "towns_and_towers",
+      "is_disabled": false,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    }
+  ],
+  "structures": [
+    {
+      "name": "minecraft:ancient_city",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:buried_treasure",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:end_city",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:fortress",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:mansion",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:mineshaft",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:mineshaft_mesa",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:monument",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 10,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ocean_ruin_cold",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ocean_ruin_warm",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_desert",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_jungle",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_mountain",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_ocean",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:ruined_portal_swamp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:shipwreck",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:shipwreck_beached",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:stronghold",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 10000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:swamp_hut",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:trail_ruins",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "minecraft:trial_chambers",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 5000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "explorify:badlands_pyramid",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:black_spiral",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:campsite",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:dark_forest_settlement",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:desert_shrine",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:farmstead",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:guide_post_cold",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4800,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "explorify:guide_post_warm",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8400,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "explorify:mangrove_hut",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:mausoleum",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "explorify:tavern",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "friendsandfoes:beekeeper_hut",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "friendsandfoes:citadel",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 10000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "frostiful:frostologer_castle",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:badlands_miner_outpost",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:cave_chamber_archeology_ruins",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:deepslate_camp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:desert_ruins",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:firewatch_tower_birch",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6700,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_cherry",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_dark_oak",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_jungle",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_mangrove",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_pale",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_savanna",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:firewatch_tower_swamp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:illager_camp",
+      "blacklisted_biomes": [
+        "minecraft:river"
+      ],
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:illager_hideout",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:illager_manor",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:jungle_ruins",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 7000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:lone_citadel",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:mangrove_witch_hut",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_keep",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_port",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_skeleton_tower_crimson",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_skeleton_tower_fort",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_skeleton_tower_soul",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:nether_skeleton_tower_warped",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:pale_residence",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:piglin_camp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:piglin_camp_collony",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:piglin_donjon",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:piglin_outstation",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 4000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:remnant_bee_keeper",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_big_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_big_remnant_2",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_big_remnant_3",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_birch_graveyard",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 5000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_bridge_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 7000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:remnant_bundle_tent",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_bunny_base",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_classic_village",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_desert_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_forest_smith",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_frog_ranch",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_graveyard",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 3500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_lava_chicken",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 5000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_medium_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_medium_remnant_2",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_miner_hut",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_mud_brick_constructor",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_ominous_shop",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_ruin_farmer",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_ruin_smith",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:remnant_sawmill",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 25000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_school_remnant",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_taiga_castle",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_woodland_hud",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:remnant_zombie_horse_ranch",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:ruin_town",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:stray_fort",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8420,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:stray_outlook",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_acacia",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6868,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_birch",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6767,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_cherry",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 6969,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_dark_oak",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_desert",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_jungle",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_mangrove",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_oak",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_pale",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_snowy",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_spruce",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:tavern_swamp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:trident_trial_monument",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 8000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:underground_house",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:village_birch",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:village_jungle",
+      "override_global_flatness_check": false,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:village_swamp",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 2000,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "nova_structures:well_dark_oak",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:well_spruce",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:wild_ruin",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "nova_structures:witch_villa",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    },
+    {
+      "name": "serversidehorror:rejoin_dungeon",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:small_traps/trap_1",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:small_traps/trap_2",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:small_traps/trap_3",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:small_traps/trap_4",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_1",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_10",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_11",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_12",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_13",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_14",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_15",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_2",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_3",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_4",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_5",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_6",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_7",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_8",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:traps/trap_9",
+      "is_disabled": true
+    },
+    {
+      "name": "serversidehorror:village_old_plains",
+      "is_disabled": true
+    },
+    {
+      "name": "towns_and_towers:village_beach",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 5000,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "towns_and_towers:wreckage_ocean",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 1500,
+      "max_distance_from_world_center": 0,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "flatness_check_allow_non_solid_blocks": false,
+      "flatness_check_mode": "AUTO",
+      "flatness_check_max_height_difference": 21
+    }
+  ],
+  "structure_sets": [
+    {
+      "spacing": 49,
+      "separation": 8,
+      "name": "explorify:desert_shrines",
+      "is_disabled": false,
+      "salt": 89294828,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "explorify:desert_shrine": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "explorify:guide_posts",
+      "is_disabled": false,
+      "salt": 31205983,
+      "frequency": 0.665,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "explorify:guide_post_cold": 1,
+        "explorify:guide_post_warm": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "explorify:supply_caches",
+      "is_disabled": false,
+      "salt": 12413523,
+      "frequency": 0.42400002,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:supply_cache/taiga": 1,
+        "explorify:supply_cache/desert": 1,
+        "explorify:supply_cache/jungle": 1,
+        "explorify:supply_cache/birch": 1,
+        "explorify:supply_cache/forest": 1,
+        "explorify:supply_cache/dark": 1,
+        "explorify:supply_cache/mangrove": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "friendsandfoes:citadel",
+      "is_disabled": false,
+      "salt": 878514152,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "friendsandfoes:citadel": 1
+      }
+    },
+    {
+      "spacing": 40,
+      "separation": 15,
+      "name": "minecraft:ruined_portals",
+      "is_disabled": false,
+      "salt": 34222645,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:ruined_portal": 2,
+        "minecraft:ruined_portal_nether": 1,
+        "minecraft:ruined_portal_swamp": 3,
+        "minecraft:ruined_portal_mountain": 2,
+        "minecraft:ruined_portal_jungle": 1,
+        "minecraft:ruined_portal_ocean": 1,
+        "minecraft:ruined_portal_desert": 3
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 69,
+      "name": "minecraft:trial_chambers",
+      "is_disabled": false,
+      "salt": 94251327,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:trial_chambers": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 69,
+      "name": "nova_structures:firewatch_towers",
+      "is_disabled": false,
+      "salt": 123,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "nova_structures:firewatch_tower_cherry": 1,
+        "nova_structures:firewatch_tower_mangrove": 1,
+        "nova_structures:firewatch_tower_dark_oak": 1,
+        "nova_structures:firewatch_tower_forest": 1,
+        "nova_structures:firewatch_tower_birch": 1,
+        "nova_structures:firewatch_tower_taiga": 1,
+        "nova_structures:firewatch_tower_pale": 1,
+        "nova_structures:firewatch_tower_jungle": 1,
+        "nova_structures:firewatch_tower_savanna": 1,
+        "nova_structures:firewatch_tower_swamp": 1
+      }
+    },
+    {
+      "spacing": 191,
+      "separation": 26,
+      "name": "nova_structures:shrines",
+      "is_disabled": false,
+      "salt": 78409300,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "nova_structures:shrine_combat_tier_1": 2,
+        "nova_structures:shrine_combat_tier_2": 2,
+        "nova_structures:shrine_combat_tier_3": 5,
+        "nova_structures:shrine_combat_tier_4": 4,
+        "nova_structures:shrine_combat_tier_5": 3,
+        "nova_structures:shrine_combat_tier_6": 1,
+        "nova_structures:shrine_biome_tier_1": 2,
+        "nova_structures:shrine_biome_tier_2": 2,
+        "nova_structures:shrine_biome_tier_3": 5,
+        "nova_structures:shrine_biome_tier_4": 4,
+        "nova_structures:shrine_biome_tier_5": 3
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 51,
+      "name": "nova_structures:taverns",
+      "is_disabled": false,
+      "salt": 783,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "nova_structures:tavern_cherry": 1,
+        "nova_structures:tavern_oak": 1,
+        "nova_structures:tavern_birch": 1,
+        "nova_structures:tavern_acacia": 1,
+        "nova_structures:tavern_jungle": 1,
+        "nova_structures:tavern_mangrove": 1,
+        "nova_structures:tavern_swamp": 1,
+        "nova_structures:tavern_dark_oak": 1,
+        "nova_structures:tavern_pale": 1,
+        "nova_structures:tavern_desert": 1,
+        "nova_structures:tavern_snowy": 1,
+        "nova_structures:tavern_spruce": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 69,
+      "name": "nova_structures:wells",
+      "is_disabled": false,
+      "salt": 430930,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "nova_structures:well_birch": 1,
+        "nova_structures:well_dark_oak": 1,
+        "nova_structures:well_savana": 1,
+        "nova_structures:well_spruce": 1,
+        "nova_structures:well_oak": 1,
+        "nova_structures:well_jungle": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "nullscape:dragon_skeleton",
+      "is_disabled": false,
+      "salt": 461798080,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "nullscape:dragon_skeleton": 1
+      }
+    },
+    {
+      "spacing": 16,
+      "separation": 8,
+      "name": "serversidehorror:traps",
+      "is_disabled": true,
+      "salt": 18052011,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "serversidehorror:traps/trap_10": 15,
+        "serversidehorror:traps/trap_11": 20,
+        "serversidehorror:traps/trap_1": 10,
+        "serversidehorror:traps/trap_12": 1,
+        "serversidehorror:traps/trap_2": 20,
+        "serversidehorror:traps/trap_13": 15,
+        "serversidehorror:traps/trap_14": 20,
+        "serversidehorror:traps/trap_15": 1,
+        "serversidehorror:traps/trap_5": 20,
+        "serversidehorror:traps/trap_6": 1,
+        "serversidehorror:traps/trap_3": 20,
+        "serversidehorror:traps/trap_4": 20,
+        "serversidehorror:traps/trap_9": 10,
+        "serversidehorror:traps/trap_7": 10,
+        "serversidehorror:traps/trap_8": 20
+      }
+    },
+    {
+      "spacing": 100,
+      "separation": 30,
+      "name": "serversidehorror:villages_old",
+      "is_disabled": true,
+      "salt": 2000,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "serversidehorror:village_old_plains": 1
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "takesapillage:pillager_structure",
+      "is_disabled": false,
+      "salt": 10520565,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "takesapillage:bastille": 1,
+        "takesapillage:pillager_camp": 2
+      }
+    },
+    {
+      "spacing": 96,
+      "separation": 48,
+      "name": "towns_and_towers:other",
+      "is_disabled": false,
+      "salt": 213742069,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "towns_and_towers:wreckage_ocean": 1,
+        "towns_and_towers:mimic_desert": 2
+      }
+    },
+    {
+      "spacing": 48,
+      "separation": 12,
+      "name": "towns_and_towers:towers",
+      "is_disabled": false,
+      "salt": 213742069,
+      "frequency": 0.2,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "towns_and_towers:pillager_outpost_jungle": 5,
+        "towns_and_towers:pillager_outpost_snowy_slopes": 5,
+        "towns_and_towers:exclusives/pillager_outpost_swedish": 5,
+        "towns_and_towers:pillager_outpost_forest": 5,
+        "towns_and_towers:pillager_outpost_ocean": 1,
+        "towns_and_towers:exclusives/pillager_outpost_iberian": 5,
+        "towns_and_towers:pillager_outpost_mushroom_fields": 0,
+        "towns_and_towers:pillager_outpost_desert": 5,
+        "towns_and_towers:pillager_outpost_sunflower_plains": 5,
+        "towns_and_towers:pillager_outpost_badlands": 5,
+        "towns_and_towers:exclusives/pillager_outpost_classic": 5,
+        "towns_and_towers:pillager_outpost_savanna_plateau": 5,
+        "towns_and_towers:exclusives/pillager_outpost_rustic": 5,
+        "towns_and_towers:pillager_outpost_old_growth_taiga": 5,
+        "towns_and_towers:pillager_outpost_savanna": 5,
+        "towns_and_towers:pillager_outpost_sparse_jungle": 5,
+        "towns_and_towers:pillager_outpost_snowy_plains": 5,
+        "towns_and_towers:pillager_outpost_snowy_taiga": 5,
+        "towns_and_towers:exclusives/pillager_outpost_oriental": 5,
+        "towns_and_towers:pillager_outpost_swamp": 5,
+        "towns_and_towers:pillager_outpost_taiga": 5,
+        "towns_and_towers:pillager_outpost_meadow": 5,
+        "towns_and_towers:pillager_outpost_wooded_badlands": 5,
+        "towns_and_towers:pillager_outpost_birch_forest": 1,
+        "towns_and_towers:pillager_outpost_flower_forest": 5,
+        "towns_and_towers:exclusives/pillager_outpost_mediterranean": 5,
+        "towns_and_towers:pillager_outpost_grove": 5,
+        "towns_and_towers:exclusives/pillager_outpost_nilotic": 5,
+        "towns_and_towers:pillager_outpost_beach": 1,
+        "towns_and_towers:exclusives/pillager_outpost_tudor": 5,
+        "towns_and_towers:pillager_outpost_snowy_beach": 1
+      }
+    },
+    {
+      "spacing": 51,
+      "separation": 12,
+      "name": "towns_and_towers:towns",
+      "is_disabled": false,
+      "salt": 213742069,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "towns_and_towers:village_swamp": 5,
+        "towns_and_towers:exclusives/village_mediterranean": 5,
+        "towns_and_towers:village_snowy_slopes": 5,
+        "towns_and_towers:village_beach": 1,
+        "towns_and_towers:exclusives/village_tudor": 5,
+        "towns_and_towers:exclusives/village_nilotic": 5,
+        "towns_and_towers:village_savanna_plateau": 5,
+        "towns_and_towers:exclusives/village_rustic": 5,
+        "towns_and_towers:village_mushroom_fields": 5,
+        "towns_and_towers:village_old_growth_taiga": 5,
+        "towns_and_towers:village_jungle": 5,
+        "towns_and_towers:village_sparse_jungle": 5,
+        "towns_and_towers:village_ocean": 1,
+        "towns_and_towers:village_grove": 5,
+        "towns_and_towers:village_forest": 5,
+        "towns_and_towers:exclusives/village_swedish": 5,
+        "towns_and_towers:village_snowy_taiga": 5,
+        "towns_and_towers:exclusives/village_wandering_trader_camp": 5,
+        "towns_and_towers:village_flower_forest": 5,
+        "towns_and_towers:exclusives/village_classic": 5,
+        "towns_and_towers:village_wooded_badlands": 5,
+        "towns_and_towers:village_sunflower_plains": 5,
+        "towns_and_towers:village_badlands": 2,
+        "towns_and_towers:village_birch_forest": 2,
+        "towns_and_towers:village_meadow": 5,
+        "towns_and_towers:exclusives/village_iberian": 5,
+        "towns_and_towers:exclusives/village_piglin": 5
+      }
+    }
+  ],
+  "structure_template_pools": []
+}

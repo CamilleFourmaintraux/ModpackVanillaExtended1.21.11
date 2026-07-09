@@ -1,0 +1,11 @@
+{
+  "markerItem": {
+    "field_13353": "minecraft",
+    "field_13355": "stick"
+  },
+  "enableWorkstationMarking": true,
+  "enableBedMarking": true,
+  "requireSneaking": true,
+  "pathfindingTweaks": false,
+  "actionBarMessages": true
+}

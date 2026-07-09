@@ -1,0 +1,18 @@
+filename = 'cheap-craftable-gunpowder-1.0.0.jar'
+name = 'Cheap craftable gunpowder'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '06e8579d7043a8479ad7fbc002d5ae052956deabbac64a52171c534504cefdfcb2a871880720172e97ce96757c74d3bab2a07a523f6ddc17cbb8dce99642bf61'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vR9EWH35/versions/bIOAfiXo/cheap-craftable-gunpowder-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'vR9EWH35'
+version = 'bIOAfiXo'

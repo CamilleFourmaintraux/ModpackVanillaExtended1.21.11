@@ -1,0 +1,18 @@
+filename = 'simplehammers-fabric-1.21.11-1.0.5.jar'
+name = 'Simple Hammers'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.0.5'
+
+[download]
+hash = '0b4d158fb3751a8211be49e102a4ac1bcc9c2a41a1c40cb32b4afe0e694d5cf43b7903f883d5efaafaea17486f4df63ac2d50e0e38fbb3f579bad796493db684'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/72q1EEK2/versions/U3s0NFIh/simplehammers-fabric-1.21.11-1.0.5.jar'
+
+[update.modrinth]
+mod-id = '72q1EEK2'
+version = 'U3s0NFIh'

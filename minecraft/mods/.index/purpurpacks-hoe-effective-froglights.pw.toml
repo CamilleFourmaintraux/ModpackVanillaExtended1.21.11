@@ -1,0 +1,21 @@
+filename = 'effective_tools_hoe_froglights_v3.12-fabric.jar'
+name = 'Hoe Effective Froglights [PurpurPack]'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11', '26.1', '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.12-fabric'
+
+[download]
+hash = 'e1616932d8adf76fef36cdaeb691621fe5f05af3ebcbc30b50ae8131b02baa25870fb334f4687eb9a3fb12f228dba15336bc697980939fd5d7ef784f00034b1a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dpLYDTiH/versions/aQXBep7c/effective_tools_hoe_froglights_v3.12-fabric.jar'
+
+[update.modrinth]
+mod-id = 'dpLYDTiH'
+version = 'aQXBep7c'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

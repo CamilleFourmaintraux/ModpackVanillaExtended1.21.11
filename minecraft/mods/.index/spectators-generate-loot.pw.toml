@@ -1,0 +1,38 @@
+filename = 'spectators-generate-loot-1.0.1.jar'
+name = 'Spectators Generate Loot'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.1'
+
+[download]
+hash = '53d1d99105ea50632b4fad687b7b105efd03e9c154c342d11b0fbf868c46ae35c99869bf3e7cd03807322b929d18f836995699b200159dc7cb7eefcfb4ba9f5a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NcDkcojp/versions/fxiLErwF/spectators-generate-loot-1.0.1.jar'
+
+[update.modrinth]
+mod-id = 'NcDkcojp'
+version = 'fxiLErwF'

@@ -1,0 +1,29 @@
+filename = 'DeathFinder-v21.11.1-mc1.21.11-Fabric.jar'
+name = 'Death Finder'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '21.11.1'
+
+[download]
+hash = '5ec162a907efffdeab8ce67142b58484ebb81fd27be90744fa497744f2a8deda2e15aa2b394e31ad709286c5096d2721493a718e62174e389f6c2d98656979ff'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wNxIBREV/versions/Fa4J4cUk/DeathFinder-v21.11.1-mc1.21.11-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'wNxIBREV'
+version = 'Fa4J4cUk'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

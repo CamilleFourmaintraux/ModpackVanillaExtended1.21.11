@@ -1,0 +1,18 @@
+filename = 'quad-1.2.15+1.21.11-fabric.jar'
+name = 'Quad'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.15+1.21.11-Fabric'
+
+[download]
+hash = '98bfba0124e84bce47ce51602ebbc1d4c98180a7b38ce38adc30b8a57374ddc3c5437fb0c0c7c16f934b18d92ac20dc5c9a644df97712eb4e2b68443ee03ebf0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7jzrCiK0/versions/TU9uupLI/quad-1.2.15%2B1.21.11-fabric.jar'
+
+[update.modrinth]
+mod-id = '7jzrCiK0'
+version = 'TU9uupLI'

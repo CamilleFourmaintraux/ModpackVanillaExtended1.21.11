@@ -1,0 +1,18 @@
+filename = 'cheap-lanterns-1.0.0.jar'
+name = 'Cheap Lanterns'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '957e7416d030442a332a1ff0aa6566d527a497b98fa31fdd71037de424d8230ed74b0b5dd2eddad121fb7f3710bc80ca10d1c4f69989efc62fa56b3002db1f76'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9hVG0y7v/versions/GO0inIQs/cheap-lanterns-1.0.0.jar'
+
+[update.modrinth]
+mod-id = '9hVG0y7v'
+version = 'GO0inIQs'

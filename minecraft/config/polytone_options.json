@@ -1,0 +1,7 @@
+{
+  "polytone:lenient_loading": true,
+  "polytone:legacy_parsing": true,
+  "polytone:particles_throttle": 1.0,
+  "polytone:custom_particles_async": false,
+  "polytone:auto_particle_rate_limit": false
+}

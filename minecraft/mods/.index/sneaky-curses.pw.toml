@@ -1,0 +1,29 @@
+filename = 'SneakyCurses-v21.11.0-mc1.21.11-Fabric.jar'
+name = 'Sneaky Curses'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '21.11.0'
+
+[download]
+hash = '5f9b568436e778ad78a786cdd859df12586acf19ac345320607287f4c1ee21233ee30b9b5d0fcbe22ecd76c7a6d85c19feab46edf81cfdb72f18dcffae719e94'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TivKCwTx/versions/BVuhkh6i/SneakyCurses-v21.11.0-mc1.21.11-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'TivKCwTx'
+version = 'BVuhkh6i'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'

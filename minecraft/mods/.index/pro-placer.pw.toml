@@ -1,0 +1,29 @@
+filename = 'ProPlacer-v21.11.0-mc1.21.11-Fabric.jar'
+name = 'Pro Placer'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '21.11.0'
+
+[download]
+hash = '331e843a9c981fce89be25af2f8abe9f2c5de239a21d1f7e55d2966f04df023c801f09b4c6dfe88082b2384015b1440eca20899b3e359148001d0bb849963c24'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LhK0LkWd/versions/xRmlwu1T/ProPlacer-v21.11.0-mc1.21.11-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'LhK0LkWd'
+version = 'xRmlwu1T'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

@@ -1,0 +1,18 @@
+filename = 'spooky_paintings_-2.0.0-fabric-1.21.11.jar'
+name = "Leon's Spooky Paintings"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.1.0'
+
+[download]
+hash = '18136ad66d9e1b28d48dbe6fa3888a26e177fbad1629a141db0b0d5f443c165f636d795b8a83cdd3e86773921873384354e361e48b87ae3c8a93f4d3ae2fa9f0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zO2AAKf6/versions/oLGREZ8J/spooky_paintings_-2.0.0-fabric-1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'zO2AAKf6'
+version = 'oLGREZ8J'

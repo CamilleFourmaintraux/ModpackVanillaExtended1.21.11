@@ -1,0 +1,18 @@
+filename = 'Birch_Revamp_1.21.4.zip'
+name = 'Birch Revamp'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2'
+
+[download]
+hash = '3a6ddb063dfdf0873e45ff24a60d69889ca4812a6800611ca8804412c7eebfa468e18a05dab59be0e7410b9bd9de96c5fb5f4870e96a1ab1f466e06c3b3c43b0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NOuNpGy8/versions/A9o7nK5p/Birch_Revamp_1.21.4.zip'
+
+[update.modrinth]
+mod-id = 'NOuNpGy8'
+version = 'A9o7nK5p'

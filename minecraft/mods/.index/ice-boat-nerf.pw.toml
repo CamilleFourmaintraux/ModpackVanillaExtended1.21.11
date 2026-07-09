@@ -1,0 +1,21 @@
+filename = 'ice-boat-nerf-1.2.7+MC1.21.2-1.21.11.jar'
+name = 'Ice Boat Nerf'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.7+MC1.21.2-1.21.11'
+
+[download]
+hash = 'eb9466c6fbdc38f916e1f58ad4855d89e682616055dc0eec318c5905aad4e0cafd0b7debd83ee1989610aa40d56ff8f8d996d3858e1f827c3209f335f7e59a8b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Udjno5eL/versions/pil43Syq/ice-boat-nerf-1.2.7%2BMC1.21.2-1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'Udjno5eL'
+version = 'pil43Syq'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

@@ -1,0 +1,21 @@
+filename = 'VanillaExperiencePlus.zip'
+name = 'Vanilla Experience+'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.5'
+
+[download]
+hash = '7a9cec33481d0f511324194ab475c0c0190d5fd7fabc3d002cff10a43c75566960b50f578a6df0ff732a48c38bc3be84b076288458c627395323cce5b34607a6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8bf2GogI/versions/OaFUK1Lx/§6§lVanilla Experience%2B§0.zip'
+
+[update.modrinth]
+mod-id = '8bf2GogI'
+version = 'OaFUK1Lx'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'qBYnVP8S'
+type = 'OPTIONAL'

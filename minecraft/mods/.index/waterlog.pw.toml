@@ -1,0 +1,26 @@
+filename = 'waterlog-1.0.5.jar'
+name = 'Waterlog'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.5'
+
+[download]
+hash = 'd1619412a6255d37545fdba536fe5b386222cbb9057b59b127e3f8cbf5e5b7adf52695125191812ed9ef5b0e93d7c4d51ff11ac083ade7499226f30651485f09'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ctFAPKUl/versions/NU6YaOK6/waterlog-1.0.5.jar'
+
+[update.modrinth]
+mod-id = 'ctFAPKUl'
+version = 'NU6YaOK6'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bN4q2D7b'
+type = 'OPTIONAL'
+version = 'TC5jt3GW'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

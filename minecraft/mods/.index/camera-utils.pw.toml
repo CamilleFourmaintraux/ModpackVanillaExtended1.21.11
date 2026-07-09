@@ -1,0 +1,18 @@
+filename = 'camerautils-fabric-1.21.11-1.1.2.jar'
+name = 'Camera Utils'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'fabric-1.21.11-1.1.2'
+
+[download]
+hash = 'f7057fdd442035de9fe1b04089d4882ba7734a2c61213c37c21ee0e7d6f8e485959973a328c077471406808288d56ec43af6170544dd30c9a9c9e6bd24a2aca7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rrwQMaWQ/versions/iTsiAfu8/camerautils-fabric-1.21.11-1.1.2.jar'
+
+[update.modrinth]
+mod-id = 'rrwQMaWQ'
+version = 'iTsiAfu8'

@@ -1,0 +1,25 @@
+filename = 'soundboard-fabric-1.21.11-0.2.0.jar'
+name = 'Simple Voice Chat Soundboard'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-1.21.11-0.2.0'
+
+[download]
+hash = '195afdb4d4db3d389091386f1f2545e1f623f197ca1b4f61c123a26f7375d422ffc0015054b3c21878fed0a2588ad76f989b085e5886e0c3eaab37090031218c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ei0eQWPK/versions/8lPFwvZf/soundboard-fabric-1.21.11-0.2.0.jar'
+
+[update.modrinth]
+mod-id = 'Ei0eQWPK'
+version = '8lPFwvZf'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9eGKb6K1'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

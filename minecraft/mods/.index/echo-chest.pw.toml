@@ -1,0 +1,29 @@
+filename = 'EchoChest-v21.11.1-mc1.21.11-Fabric.jar'
+name = 'Echo Chest'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '21.11.1'
+
+[download]
+hash = '9391c9063ad9392971614d5a3cf5e328343dec78848c75d145c7e7f7366a5e2f8d543ccd47692419f7f8b5cbd1658a3edb7b83a6411ac6cfc1825410d96b48d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/m3pkVbY8/versions/pdobdnLK/EchoChest-v21.11.1-mc1.21.11-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'm3pkVbY8'
+version = 'pdobdnLK'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

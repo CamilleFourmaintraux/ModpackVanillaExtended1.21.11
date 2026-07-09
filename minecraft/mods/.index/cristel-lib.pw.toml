@@ -1,0 +1,25 @@
+filename = 'cristellib-fabric-1.21.11-3.1.7.jar'
+name = 'Cristel Lib'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-1.21.11-3.1.7'
+
+[download]
+hash = '0ef8f505f8acd70b67d72933fe41aff0831b8d6dee40d1e2058b7ac1d5b8fb9324b5ad978e072799fda2e1bba72725ea4323aa3c6243c5a284bec47b0f613c0c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cl223EMc/versions/1NM741mO/cristellib-fabric-1.21.11-3.1.7.jar'
+
+[update.modrinth]
+mod-id = 'cl223EMc'
+version = '1NM741mO'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

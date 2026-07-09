@@ -1,0 +1,18 @@
+filename = 'leash-villager-1.0.0+mc1.21.11.jar'
+name = 'Leash Villager'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0+mc1.21.11'
+
+[download]
+hash = '8ea8bad2eb97b926700a7e03b59ec429f6bd631b7d2126efe1ca618b2873f0bcacab7a489a5c1c7ef41abb7e796d896cd4876b10fe5a9b3d2ef079d4e8acaa2f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Nken9kmQ/versions/jI5OQJlK/leash-villager-1.0.0%2Bmc1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'Nken9kmQ'
+version = 'jI5OQJlK'

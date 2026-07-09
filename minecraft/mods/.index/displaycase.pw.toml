@@ -1,0 +1,18 @@
+filename = 'display_case-fabric-1.21.9-1.3.jar'
+name = 'Display Case'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3'
+
+[download]
+hash = '48fbd633c42fe1d0756cd9545f722eb8b1100d5e5c10de3f6380e2ba3b4cd60c84400a71a97c193eae1e269740776b91ce0c965ea692d43c482a4efd938c168a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cSIsh4gX/versions/eVlYnWGF/display_case-fabric-1.21.9-1.3.jar'
+
+[update.modrinth]
+mod-id = 'cSIsh4gX'
+version = 'eVlYnWGF'

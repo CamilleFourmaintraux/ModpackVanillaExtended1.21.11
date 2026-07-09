@@ -1,0 +1,21 @@
+filename = 'nethermap-4.2.0+1.21.5.jar'
+name = 'Better Nether Map'
+side = 'server'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9 rc1', '1.21.9-rc1', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.2.0+1.21.5'
+
+[download]
+hash = 'e6bec8dbe66e99f6d84196ce614a7f4c2586a527c9f757c1c413a91b14a6b98d8f6a32772b42d10b4da09a467517662376d02172f35a5f9f320d6e8d5e46f047'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fdtm99de/versions/FVfS4Ubi/nethermap-4.2.0%2B1.21.5.jar'
+
+[update.modrinth]
+mod-id = 'fdtm99de'
+version = 'FVfS4Ubi'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

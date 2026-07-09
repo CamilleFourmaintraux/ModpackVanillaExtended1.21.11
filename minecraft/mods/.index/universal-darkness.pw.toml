@@ -1,0 +1,21 @@
+filename = 'universal-darkness-1.0.3+1.21.9.jar'
+name = 'Universal Darkness│通用黑暗'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.3+1.21.9+mod'
+
+[download]
+hash = 'c2ec3b2221d601aaeae423b7d73dc0f1d0439a9a519738e444b256ea9d9a87a5e74e760441ba6c1604a37c0123f0517fb744e092b02d0869c889e87540100e5b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/O1EIhSWk/versions/YfGrYMGA/universal-darkness-1.0.3%2B1.21.9.jar'
+
+[update.modrinth]
+mod-id = 'O1EIhSWk'
+version = 'YfGrYMGA'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'yqoMZQty'
+type = 'REQUIRED'

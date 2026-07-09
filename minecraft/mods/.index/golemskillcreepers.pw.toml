@@ -1,0 +1,18 @@
+filename = 'golemskillcreepers-fabric-1.0.0+1.21.11.jar'
+name = 'Golems Kill Creepers'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0+1.21.11'
+
+[download]
+hash = '5063ce68dab9b08e3d73aa14175b99135e28f63f166dc4f9f6e0f9a822d4c1b5e3355a59b78613c4b73d722047db39dcfa4ecc383c7130687b6a14f8331d4347'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LvD1YCoT/versions/DOoyQhCj/golemskillcreepers-fabric-1.0.0%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'LvD1YCoT'
+version = 'DOoyQhCj'

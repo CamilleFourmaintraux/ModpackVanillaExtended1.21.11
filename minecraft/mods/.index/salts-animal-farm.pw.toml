@@ -1,0 +1,21 @@
+filename = 'salts_animal_farm-1.21.11-Fabric-0.2.jar'
+name = "Salt's Animal Farm"
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.2'
+
+[download]
+hash = '75c0d6ac0e5134a1939512ca9ee9819987892d30d76a260cbb79a868e013e5f8d4c2226a5d97637749f3d2dbeb59a839605aaec4380e4b415392f13135d33a85'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/X2m1QNPV/versions/E1gekMyc/salts_animal_farm-1.21.11-Fabric-0.2.jar'
+
+[update.modrinth]
+mod-id = 'X2m1QNPV'
+version = 'E1gekMyc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

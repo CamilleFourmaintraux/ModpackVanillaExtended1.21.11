@@ -1,0 +1,25 @@
+filename = 'clientsort-fabric-2.2.2+1.21.11.jar'
+name = 'Client Sort'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.2.2+1.21.11'
+
+[download]
+hash = '6cd31623a37ef8fe848fa2716a799c5305952e5e679b8dd742ce43e3880e28db7ff7e4969266b52ed43b5f23b03384603e944eac019a8faa76a3e13567c019bc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/K0AkAin6/versions/GOo6sdCe/clientsort-fabric-2.2.2%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'K0AkAin6'
+version = 'GOo6sdCe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

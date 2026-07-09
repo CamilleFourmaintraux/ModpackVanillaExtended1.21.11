@@ -1,0 +1,21 @@
+filename = 'giantspawn-1.21.11-5.3.jar'
+name = 'Giant Spawn'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.11-5.3-fabric+forge+neo'
+
+[download]
+hash = 'ba1886cf9e1c47209b29f2f29d56d2932801452e02bf2414c17626016f91fd30ad5fb280674d3eed76d85c29ea77865cb93b9d917911f7d25b11fc1ceadaeb81'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/iWwn7s9U/versions/ZXIaITrF/giantspawn-1.21.11-5.3.jar'
+
+[update.modrinth]
+mod-id = 'iWwn7s9U'
+version = 'ZXIaITrF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

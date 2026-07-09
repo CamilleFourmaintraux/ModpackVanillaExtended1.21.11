@@ -1,0 +1,19 @@
+{
+	"enableMod": true,
+	"minimumDurability": 1,
+	"itemOverrides": {
+		"item.minecraft.carrot_on_a_stick": "NEVER",
+		"item.minecraft.warped_fungus_on_a_stick": "NEVER",
+		"item.minecraft.flint_and_steel": "NEVER",
+		"item.minecraft.fishing_rod": "ENCHANTED_ONLY",
+		"item.minecraft.shears": "NEVER",
+		"item.minecraft.brush": "NEVER",
+		"item.ecologics.crab_claw": "NEVER",
+		"block.farmersdelight.skillet": "ENCHANTED_ONLY",
+		"item.farmersdelight.flint_knife": "ENCHANTED_ONLY",
+		"item.farmersdelight.iron_knife": "ENCHANTED_ONLY",
+		"item.farmersdelight.copper_knife": "ENCHANTED_ONLY",
+		"item.takesapillage.ravager_horn": "NEVER",
+		"item.earlygamefirestarter.fire_starter": "NEVER"
+	}
+}

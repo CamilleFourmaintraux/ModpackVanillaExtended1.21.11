@@ -1,0 +1,18 @@
+filename = 'fortunate-ancient-debris-4.2.jar'
+name = 'Fortunate Ancient Debris'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.2+mod'
+
+[download]
+hash = '85cc1dd95c1c211287ffc3e172388507a56ff620b628e2a201655f7d55ec4714842332230edae0ece5f6e1ec628dbebe2dc4fd698e59ed026914b5963e9b718b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/eBvPjIeN/versions/Mr6sRUcm/fortunate-ancient-debris-4.2.jar'
+
+[update.modrinth]
+mod-id = 'eBvPjIeN'
+version = 'Mr6sRUcm'

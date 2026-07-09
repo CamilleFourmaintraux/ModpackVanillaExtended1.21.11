@@ -1,0 +1,9 @@
+{
+  "showDistance": true,
+  "showDistanceWhenOffMap": true,
+  "showDistanceInsideBoundaries": true,
+  "showStructureDistances": true,
+  "distanceFormat": "%dm",
+  "useShortUnits": true,
+  "shortUnitThreshold": 1000
+}

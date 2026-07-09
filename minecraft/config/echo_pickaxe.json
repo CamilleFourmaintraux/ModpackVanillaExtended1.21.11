@@ -1,0 +1,43 @@
+{
+  "echoRadius": 2,
+  "echoDurationTicks": 20,
+  "enableSound": true,
+  "enableParticles": true,
+  "activationState": "ALWAYS",
+  "allowedMaterials": {
+    "wood": false,
+    "stone": false,
+    "iron": false,
+    "gold": true,
+    "diamond": true,
+    "netherite": true
+  },
+  "enchantmentRequirements": {
+    "efficiency5": false,
+    "fortune3": false,
+    "silkTouch": false
+  },
+  "overworldOres": {
+    "coal": true,
+    "iron": true,
+    "copper": true,
+    "gold": true,
+    "redstone": true,
+    "lapis": true,
+    "diamond": true,
+    "emerald": true
+  },
+  "netherOres": {
+    "quartz": true,
+    "ancientDebris": true,
+    "gildedBlackstone": true
+  },
+  "sonarSettings": {
+    "enableSonar": true,
+    "sonarRadius": 7,
+    "sonarShardCost": 1,
+    "sonarVisionTicks": 64,
+    "sonarCooldownTicks": 42,
+    "sonarMaxReveals": 512
+  }
+}

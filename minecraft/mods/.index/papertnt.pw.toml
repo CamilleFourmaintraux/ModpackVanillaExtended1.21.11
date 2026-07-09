@@ -1,0 +1,18 @@
+filename = 'papertnt-1.1.3.jar'
+name = 'Paper TNT'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.3+mod'
+
+[download]
+hash = 'ce1e1359a2a4898ea676169ec70eddb3271131a9e2bbf0da2169f63b1811bbf1f7f0fcc605c037bef75cc8c86616ba33b63ae63f36b52f66d9f95387e18677bc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/i4bcR9ys/versions/7iQYgT3r/papertnt-1.1.3.jar'
+
+[update.modrinth]
+mod-id = 'i4bcR9ys'
+version = '7iQYgT3r'

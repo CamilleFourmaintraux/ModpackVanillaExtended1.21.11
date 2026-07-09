@@ -1,0 +1,18 @@
+filename = 'air-jump-enchantment-v2.0.0.jar'
+name = 'Air Jump Enchantment'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11', '26.1', '26.1.1', '26.1.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v2.0.0+mod'
+
+[download]
+hash = '607529dcd561e7fa66fe533aa88a755404c3abd7e666d50173556c38bf49a3fb43ae460d36487564722e1a69f508821d6cb940615f4cb5b246e184dcd6c569d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kK4odxRI/versions/q2NtVrsQ/air-jump-enchantment-v2.0.0.jar'
+
+[update.modrinth]
+mod-id = 'kK4odxRI'
+version = 'q2NtVrsQ'

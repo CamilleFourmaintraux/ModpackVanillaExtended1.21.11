@@ -1,0 +1,33 @@
+filename = 'economical-villager-trading-1.7.0+MC1.21.11.jar'
+name = 'Economical Villager Trading'
+side = 'server'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.7.0+MC1.21.11'
+
+[download]
+hash = '27ffed8344a7bfc6300886904a83078dc97999dd4b72047f51da10b344d18a7b7965f2cb0a71a5b1b28e859115fd7ead5a6b896c082b7244d78876970c5a6e33'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MpaztjRf/versions/Q7GVUjSh/economical-villager-trading-1.7.0%2BMC1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'MpaztjRf'
+version = 'Q7GVUjSh'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'tbAZnTrE'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

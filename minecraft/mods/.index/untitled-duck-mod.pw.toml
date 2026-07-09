@@ -1,0 +1,18 @@
+filename = 'untitledduckmod-fabric-1.21.11-1.5.6.jar'
+name = 'Untitled Duck Mod'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.5.6+fabric'
+
+[download]
+hash = 'f88351a625a065e5f07beb09f649770a7fd4c999b3ba6dfb2ff97dc3d833f9c0d6813ba4fcf9dfb1ce8b90124822608cb7bd53056faa92cb7beda14ff70f92cd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ojFjz7JF/versions/kjVdAw5R/untitledduckmod-fabric-1.21.11-1.5.6.jar'
+
+[update.modrinth]
+mod-id = 'ojFjz7JF'
+version = 'kjVdAw5R'

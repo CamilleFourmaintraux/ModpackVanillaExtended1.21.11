@@ -1,0 +1,207 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+{
+  // this is the main spread factor (default is 2)
+  //
+  // tips: a spread factor can be a decimal number (such as 1.5)
+  //       a spread factor of 1 means all structure's placements are not modified (useful if you want to use only custom spread factors)
+  //       a spread factor above 1 means all structures are rarer
+  //       a spread factor below 1 means all structures are more common
+  //       a spread factor of 0 disables all structures entirely
+  "spreadFactor": 1,
+
+  // Some structure mods/datapacks do not specify a custom salt or use the same salt for all their structures, which might cause structure overlap.
+  // Enabling this is supposed to reduce this phenomenon, as all structure sets will have their own salt, hashed from their id.
+  // If unsure, leave this enabled.
+  "idBasedSalt": true,
+
+  // this is a list of custom spread factors
+  "customSpreadFactors": [
+    {
+      "structure": "minecraft:shipwreck",
+      "factor": 2
+    },
+    {
+      "structure": "minecraft:shipwreck_beached",
+      "factor": 2
+    },
+    {
+      "structure": "friendsandfoes:beekeeper_hut",
+      "factor": 3
+    },
+    {
+      "structure": "friendsandfoes:citadel",
+      "factor": 5
+    },
+    {
+      "structure": "friendsandfoes:iceologer_cabin",
+      "factor": 3
+    },
+    {
+      "structure": "friendsandfoes:illusioner_shack",
+      "factor": 3
+    },
+    {
+      "structure": "friendsandfoes:illusioner_training_grounds",
+      "factor": 5
+    },
+    {
+      "structure": "terralith:fortified_desert_village",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:fortified_village",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:mage_complex",
+      "factor": 12
+    },
+    {
+      "structure": "terralith:mage_tower",
+      "factor": 12
+    },
+    {
+      "structure": "terralith:mage_tower_autumn",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:mage_tower_spring",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:mage_tower_summer",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:mage_tower_winter",
+      "factor": 10
+    },
+    {
+      "structure": "terralith:spire",
+      "factor": 12
+    },
+    {
+      "structure": "terralith:underground/giant_bee_hive",
+      "factor": 12
+    },
+    {
+      "structure": "nova_structures:well_birch",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:well_dark_oak",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:well_jungle",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:well_oak",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:well_savana",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:well_spruce",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:witch_villa",
+      "factor": 3
+    },
+    {
+      "structure": "nova_structures:wild_ruin",
+      "factor": 10
+    },
+    {
+      "structure": "nova_structures:firewatch_tower_birch",
+      "factor": 100
+    },
+    {
+      "structure": "nova_structures:firewatch_tower_forest",
+      "factor": 10
+    },
+    {
+      "structure": "nova_structures:firewatch_tower_taiga",
+      "factor": 10
+    },
+    {
+      "structure": "nova_structures:tavern_acacia",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:tavern_birch",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:tavern_cherry",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:tavern_jungle",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:tavern_mangrove",
+      "factor": 50
+    },
+    {
+      "structure": "nova_structures:tavern_dark_oak",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:tavern_desert",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:tavern_oak",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:tavern_snowy",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:tavern_spruce",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:tavern_swamp",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:trial_dungeon",
+      "factor": 5
+    },
+    {
+      "structure": "towns_and_towers:wreckage_ocean",
+      "factor": 10
+    },
+    {
+      "structure": "takesapillage:pillager_camp",
+      "factor": 6
+    },
+    {
+      "structure": "takesapillage:bastille",
+      "factor": 7
+    },
+    // add the structures you want to modify in the format:
+    // (don't forget to remove "//", and use dots for decimal numbers)
+    //
+    // {
+    //     "structure": "namespace:structure_name",
+    //     "factor": number
+    // },
+    //
+    // where "structure" is a structure_set or the name of a structure
+    // /!\ if you put the name of a structure, all structures in its set will be modified
+    // (example: "minecraft:village_plains" will modify all structures in the "villages" set)
+    // see https://minecraft.wiki/w/Tutorials/Custom_structures#Structure_Set for more info
+    //
+    // tip: you can dump all structure sets in a file by running the custom command /dumpstructuresets
+    // tip: the same spread factors rules apply here (set to 0 to disable said structure)
+  ]
+}

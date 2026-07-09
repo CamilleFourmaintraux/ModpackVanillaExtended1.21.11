@@ -1,0 +1,21 @@
+filename = 'MoreBookshelfVariants-1.0.7+1.21.5-Fabric.jar'
+name = 'More Bookshelves Variants'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.7+1.21.5-Fabric'
+
+[download]
+hash = 'a02f3594befdd24e2f7bd96165cf78252725c0a31d36da152e6e1610d0db6fe120f9b313ec3dc79cb81c700c651fe27194079e3929c6147c3e36157c29ff3424'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/twjW6Ggd/versions/V57g2S8g/MoreBookshelfVariants-1.0.7%2B1.21.5-Fabric.jar'
+
+[update.modrinth]
+mod-id = 'twjW6Ggd'
+version = 'V57g2S8g'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7jzrCiK0'
+type = 'REQUIRED'

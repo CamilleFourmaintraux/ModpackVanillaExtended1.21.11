@@ -1,0 +1,12 @@
+{
+  "globalState": {
+    "playWhileMuted": false,
+    "showPlayingSoundsHud": true
+  },
+  "defaultLoop": false,
+  "defaultAmplifier": 100,
+  "sounds": {},
+  "globalKeyCombos": {
+    "soundboard.sounds.stop_all": []
+  }
+}

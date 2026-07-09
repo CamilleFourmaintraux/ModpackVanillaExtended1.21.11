@@ -1,0 +1,21 @@
+filename = 'morezombievillagers-1.21.11-3.6.jar'
+name = 'More Zombie Villagers'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.11-3.6-fabric+forge+neo'
+
+[download]
+hash = '4bf0f422092ae910b921de453aa28d5b9caf238b3ebffb051a7e64ee3166b817e82a97fd031e085b3d7e816836d126b59cdfe3565da553641fd6dfe13647a6c8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/xu15hkKT/versions/tZYSSj38/morezombievillagers-1.21.11-3.6.jar'
+
+[update.modrinth]
+mod-id = 'xu15hkKT'
+version = 'tZYSSj38'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

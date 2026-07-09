@@ -1,0 +1,8 @@
+{
+  "default_backpack_size": 27,
+  "backpack_entries_get_removed": true,
+  "backpack_drop_items_on_destroyed": true,
+  "backpack_drops_on_death": true,
+  "backpack_can_be_opened_with_hand": true,
+  "backpack_can_be_unequipped_when_full": true
+}

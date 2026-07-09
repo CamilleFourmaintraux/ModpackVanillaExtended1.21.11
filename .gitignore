@@ -1,0 +1,13 @@
+.fabric/
+.mixin.out/
+.mods/
+crash-reports/
+data/
+downloads/
+frozenlibs/
+local/
+logs/
+saves/
+debug-profile.json
+command_history.txt
+usercache.json

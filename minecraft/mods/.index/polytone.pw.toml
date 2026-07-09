@@ -1,0 +1,18 @@
+filename = 'polytone-fabric-1.21.11-5.7.2.jar'
+name = 'Polytone'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.11-5.7.2'
+
+[download]
+hash = '80569465dd995a6a833fe5ed080889f231ea6c24dc2304a2685a570d01bf3bfe8057fc474e2a6239c4974ce5fc80ee815cef066e80f885e055e080b8bd8c54e3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3qAYkBMB/versions/TjXRfnHS/polytone-fabric-1.21.11-5.7.2.jar'
+
+[update.modrinth]
+mod-id = '3qAYkBMB'
+version = 'TjXRfnHS'

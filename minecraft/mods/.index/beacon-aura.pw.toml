@@ -1,0 +1,38 @@
+filename = 'beacon-aura-1.0.4.jar'
+name = 'Beacon Aura'
+side = 'server'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.4'
+
+[download]
+hash = 'ec07d2875671e788e96a9d6e63720af1875ce74319e2020ab64128d5cf636a5f90f94b11a25a3f5bd39501607e7f3685b40e34ba11aeda2ca15bcec426903d1b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oi5bUWti/versions/UoeaZCYm/beacon-aura-1.0.4.jar'
+
+[update.modrinth]
+mod-id = 'oi5bUWti'
+version = 'UoeaZCYm'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'

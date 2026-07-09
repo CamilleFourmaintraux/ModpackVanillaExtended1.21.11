@@ -1,0 +1,25 @@
+filename = 'ImmersiveUI-FABRIC-0.3.6+1.21.11.jar'
+name = 'Immersive UI'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.3.6'
+
+[download]
+hash = 'd7623c8ea0e49fb580c2e57f66525efc19e9e1cbca12526a6cb149d50def7539ec50c6b1b1e0c68212bbb7b4f370c25bf618091f2948b0eb13ddc02aa0d004b2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9wv7LuMc/versions/GkBmQQjo/ImmersiveUI-FABRIC-0.3.6%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = '9wv7LuMc'
+version = 'GkBmQQjo'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TyCTlI4b'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'RH2KUdKJ'
+type = 'REQUIRED'

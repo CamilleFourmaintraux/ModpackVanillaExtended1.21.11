@@ -1,0 +1,18 @@
+filename = 'rosegoldalloy-0.6.3-mc1.21.11.jar'
+name = 'Rose Gold Alloy - Tools, Armor and More'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.6.3-mc1.21.11'
+
+[download]
+hash = 'fc84d2d989dd462d3b0d96a6090eeb659ead3a85a56c72b5bf9547cfeec5881b688d0961417051ad833060fca600137102ab000bf50833564643a49bf9158e5b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6H0YAnKN/versions/AnSdQ3JE/rosegoldalloy-0.6.3-mc1.21.11.jar'
+
+[update.modrinth]
+mod-id = '6H0YAnKN'
+version = 'AnSdQ3JE'

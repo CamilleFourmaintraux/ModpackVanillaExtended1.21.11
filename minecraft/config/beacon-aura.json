@@ -1,0 +1,6 @@
+{
+  "extraSecondsPerLevel": 4,
+  "maxMinutesPerLevel": 15,
+  "rangeBase": 32,
+  "rangePerLevel": 32
+}

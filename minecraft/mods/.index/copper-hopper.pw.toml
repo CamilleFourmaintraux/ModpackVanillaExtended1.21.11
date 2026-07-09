@@ -1,0 +1,21 @@
+filename = 'copperhopper-fabric-0.20.4+1.21.11.jar'
+name = 'Copper Hopper'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.20.4+1.21.11'
+
+[download]
+hash = '32d456a7c670a3e40eda2faab838dfb8275060a00564206b388ed1fea0447ebfe6a4b023d1323c09bfbbd2024f7ca453e24713b390a4a0b035f1af7006a480b2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/mTI5Xg5F/versions/cORzzHkm/copperhopper-fabric-0.20.4%2B1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'mTI5Xg5F'
+version = 'cORzzHkm'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

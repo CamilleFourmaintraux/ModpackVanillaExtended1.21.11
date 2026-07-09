@@ -1,0 +1,29 @@
+filename = 'echo_pickaxe-1.1.0-Fabric-MC1.21.11.jar'
+name = 'Echo Pickaxe'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = 'e0635ca8d4d9d3d963c7c2be44b04602740faf88b62830dd8f145ba4a2de6521c239c6cf4b4b8fe507c5934ec4ae8d7258141633cd6e03c06dc73f578f7490c6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/xW5gGRnU/versions/QHrCnFQs/echo_pickaxe-1.1.0-Fabric-MC1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'xW5gGRnU'
+version = 'QHrCnFQs'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
